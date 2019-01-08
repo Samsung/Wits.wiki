@@ -11,7 +11,7 @@ Does this work with Wits? How would the refresh cycle work in this case?
 
 ***
 
-## Question 1
+## Question 2
 When starting Wits, does it also open a Web Inspector as well or does it just load and refresh the app on the TV?
 
 ## Answer
