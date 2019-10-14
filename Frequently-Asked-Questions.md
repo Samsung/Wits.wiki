@@ -57,7 +57,8 @@ npm ERR! This is probably not a problem with npm. There is likely additional log
 ## Get a 'Disconnected'
 If you installed docker or something make another ethernet, it effect to server url.
 We use the [ip npm package](https://www.npmjs.com/package/ip) and it return just one ip address even ethernet have two more.
-And the ip package doesn't recognize virtual ethernet or not. So the tv client try to connect wrong ip address.
+And the ip package doesn't recognize virtual ethernet or not. Sometimes the tv client try to connect wrong ip address. It make the disconnected.
+
 ### Resolution
 1. Open 'main.js' which is located '{your_project}/tizen/js/'.
 2. Check the IP address in line 31.
