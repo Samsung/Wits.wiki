@@ -53,3 +53,14 @@ npm ERR! This is probably not a problem with npm. There is likely additional log
   please check your run TaskManager in PC. If you find nodeJS process, close it.
 
 ***
+
+## Get a 'Disconnected'
+If you installed docker or something make another ethernet, it effect to server url.
+We use the [ip npm package](https://www.npmjs.com/package/ip) and it return just one ip address even ethernet have two more.
+And the ip package doesn't recognize virtual ethernet or not. So the tv client try to connect wrong ip address.
+### Resolution
+1. Open 'main.js' which is located '{your_project}/tizen/js/'.
+2. Check the IP address in line 31.
+3-1. If the address is correct, please write a issue.
+3-2. If the address is not matched your installed machine's ip address, remove ethernet in your pc temporarily.
+4. Run again the wits.
