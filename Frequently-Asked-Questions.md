@@ -89,6 +89,6 @@ The reason why you've got this error, It means you didn't set the sdb path to en
 Since Wits use the sdb commands internally, you need to set the sdb path to your environment variable.
 
 1. System Properties > Advanced > Open the system environment variables
-2. System variables > 'Open Path of the variable field' > Add the path which has sdb.exe "ex) C:\tizen-studio\tools"
+2. System variables > 'Open "Path" of the variable field' > Add the path which has sdb.exe "ex) C:\tizen-studio\tools"
 3. restart command line program
 4. TA-DA, It works
