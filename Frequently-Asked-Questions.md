@@ -15,7 +15,14 @@ Does this work with Wits? How would the refresh cycle work in this case?
 When starting Wits, does it also open a Web Inspector as well or does it just load and refresh the app on the TV?
 
 ## Answer
-- When starting Wits, you can choice lauch with chrome DevTools(inspector). then you using during your develeop.
+Starting Wits, you can choose an option to launch with chrome DevTools(inspector). Then you can use it during your develop.
+If you set isDebugMode to true in .witsconfig.json, It means wits will open a chrome devtool automatically.
+-   A Google Chrome window should have opened after your app installs on the TV.
+-   Click the address link on the page.
+-   This opens a DevTools window.
+-   In console tab, change the value of Execution Context Selector `top` to `ContentHTML`.
+
+![change-to-iframe](https://user-images.githubusercontent.com/24784445/63758009-14eb8480-c8f6-11e9-9f8a-cff2b282e5cc.gif)
 
 ***
 
