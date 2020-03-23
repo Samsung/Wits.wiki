@@ -99,3 +99,22 @@ Since Wits use the sdb commands internally, you need to set the sdb path to your
 2. System variables > 'Open "Path" of the variable field' > Add the path which has sdb.exe "ex) C:\tizen-studio\tools"
 3. restart command line program
 4. TA-DA, It works
+
+***
+
+## Question 6
+In case you are behind a proxy, so if you can't proceed a `wits -i` option.
+You can add your proxy Server at the .witsconfig.json
+
+## Answer
+1. Open `.witsconfig.json` file on your tizen web application. (The file is created when you run `wits -i`)
+2. Add optionalInfo with your proxy Server
+
+```js
+"optionalInfo": {
+    "proxyServer": "http://168.219.61.252:8080"
+}
+```
+
+3. Retype `wits -i`
+4. TA-DA, It works well
