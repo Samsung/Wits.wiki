@@ -118,3 +118,15 @@ You can add your proxy Server at the .witsconfig.json
 
 3. Retype `wits -i`
 4. TA-DA, It works well
+
+***
+
+## Question 7
+You need to know your TV IP Address for connection TV with Wits.
+But If you don't know your TV IP Address?
+There is a way to get to know.
+
+## Answer
+1. Turn on your TV
+2. Go `Settings > General > Network > Network Status > IP settings` on your TV with your remote controller
+3. TA-DA, now you can see your IP Address
