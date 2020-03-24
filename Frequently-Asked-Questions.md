@@ -101,26 +101,34 @@ Since Wits use the sdb commands internally, you need to set the sdb path to your
 4. TA-DA, It works
 
 For using Wits, Tizen Studio CLI binaries should be added to your `$PATH` for accessing to `tizen` and `sdb` command-line utilities.
-    - For **bash**:
-        ```bash
+
+- For **bash**:
+
+    ```bash
         $ echo 'export PATH="$HOME/tizen-studio/tools/ide/bin:$PATH"' >> ~/.bash_profile
         $ echo 'export PATH="$HOME/tizen-studio/tools:$PATH"' >> ~/.bash_profile
-        ```
-    - For **Ubuntu Desktop**:
-        ```bash
+    ```
+
+- For **Ubuntu Desktop**:
+
+    ```bash
         $ echo 'export PATH="$HOME/tizen-studio/tools/ide/bin:$PATH"' >> ~/.bashrc
         $ echo 'export PATH="$HOME/tizen-studio/tools:$PATH"' >> ~/.bashrc
-        ```
-    - For **Zsh**:
-        ```zsh
+    ```
+
+- For **Zsh**:
+
+    ```zsh
         $ echo 'export PATH="$HOME/tizen-studio/tools/ide/bin:$PATH"' >> ~/.zshrc
         $ echo 'export PATH="$HOME/tizen-studio/tools:$PATH"' >> ~/.zshrc
-        ```
-    - For **Fish shell**:
-        ```fish
+    ```
+
+- For **Fish shell**:
+
+    ```fish
         $ set -Ux fish_user_paths $HOME/tizen-studio/tools/ide/bin $fish_user_paths
         $ set -Ux fish_user_paths $HOME/tizen-studio/tools $fish_user_paths
-        ```
+    ```
 
 ***
 
