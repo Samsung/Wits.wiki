@@ -35,15 +35,14 @@ For using Wits, Tizen Studio CLI binaries should be added to your `$PATH` for ac
 
 ## Get your profile information from Tizen Studio
 Configure Tizen Studio Certificate Profile `Name` and the `path` of your profiles.xml to **.witsconfig.json**
-    The default `path` on `MacOS` is `/Users/{your-mac-username}/tizen-studio-data/profile/profiles.xml` and on `Windows` is `C:/tizen-studio-data/profile/profiles.xml`.
-    The `name` should be your pre-configured certificate profile name which is foundable at the one of these locations:
+The default `path` on `MacOS` is `/Users/{your-mac-username}/tizen-studio-data/profile/profiles.xml` and on `Windows` is `C:/tizen-studio-data/profile/profiles.xml`.
+The `name` should be your pre-configured certificate profile name which is foundable at the one of these locations:
 
-    - **Tizen Studio (Recommended)** `Tools > Certificate Manager > Certificate Profile (Actived one)`
-    - **Tizen TV SDK 2.4 (legacy)** `window > Preferences > Tizen SDK > Security Profiles`
+- **Tizen Studio (Recommended)** `Tools > Certificate Manager > Certificate Profile (Actived one)`
+- **Tizen TV SDK 2.4 (legacy)** `window > Preferences > Tizen SDK > Security Profiles`
 
-    If your `profiles.xml` is not exist at the one of the default locations, you might have it in the following legacy location.
-
-    - **Tizen TV SDK 2.4 (legacy)** `/{your-workspace}/.metadata/.plugins/org.tizen.common.sign/profiles.xml`
+If your `profiles.xml` is not exist at the one of the default locations, you might have it in the following legacy location.
+- **Tizen TV SDK 2.4 (legacy)** `/{your-workspace}/.metadata/.plugins/org.tizen.common.sign/profiles.xml`
 
 ## Data structure of .witsconfig.json
 ```js
