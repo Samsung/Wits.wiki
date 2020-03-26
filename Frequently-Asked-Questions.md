@@ -169,6 +169,12 @@ In case you've got an error like below,
 ```bash
 $ wits
 bash: wits: command not found
+
+OR
+
+$ wits
+bash: /c/Users/hyojins.kim/AppData/Roaming/npm/wits: No such file or directory
+
 ```
 
 ## Answer
