@@ -183,3 +183,32 @@ You need to install wits globally.
 ```bash
 $ npm install -g @tizentv/wits
 ```
+
+***
+
+## Question 9
+Is it available to use WITs on multiple projects?
+
+## Answer
+Yes, Of course.
+You can just run WITs on your every single project.
+For example,
+
+```sh
+$ pwd
+/e/dev/workspace/WitsTest
+$ wits -i
+$ wits -s
+
+// After using live reload feature on WitsTest
+
+$ pwd
+/e/dev/Local/WitsTest2
+$ wits -s
+
+// After using live reload feature on WitsTest2
+
+$ pwd
+/e/dev/workspace/WitsTest
+$ wits -w
+```
