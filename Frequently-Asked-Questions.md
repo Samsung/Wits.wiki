@@ -211,4 +211,7 @@ $ wits -s
 $ pwd
 /e/dev/workspace/WitsTest
 $ wits -w
+
+// Once you run wits -i, wits -s on your project,
+// You can use live reload feature as running only "wits -w"
 ```
