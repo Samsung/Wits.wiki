@@ -160,3 +160,20 @@ There is a way to get to know.
 1. Turn on your TV
 2. Go `Settings > General > Network > Network Status > IP settings` on your TV with your remote controller
 3. TA-DA, now you can see your IP Address
+
+***
+
+## Question 8
+In case you've got an error like below,
+
+```bash
+$ wits
+bash: wits: command not found
+```
+
+## Answer
+You need to install wits globally.
+
+```bash
+$ npm install -g @tizentv/wits
+```
