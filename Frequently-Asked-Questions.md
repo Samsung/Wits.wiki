@@ -213,5 +213,5 @@ $ pwd
 $ wits -w
 
 // Once you run wits -i, wits -s on your project,
-// After then you can use live reload feature as running just "wits -w"
+// After then you can use live reload feature as running just "wits -w" respectively.
 ```
