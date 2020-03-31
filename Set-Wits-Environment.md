@@ -48,12 +48,9 @@ If your `profiles.xml` is not exist at the one of the default locations, you mig
 ```js
 {
   "connectionInfo": {
-    "recentlyBaseAppPath": ".",
-    "baseAppPaths": [
-      "."
-    ],
     "width": "1920",
-    "ip": "192.168.250.250",
+    "deviceIp": "192.168.250.250",
+    "hostIp": "192.168.250.250",
     "port": 8498,
     "isDebugMode": false
   },
@@ -62,24 +59,21 @@ If your `profiles.xml` is not exist at the one of the default locations, you mig
     "path": "C:/tizen-studio-data/profile/profiles.xml"
   },
   "optionalInfo": {
-    "proxyServer": "http://192.168.250.250:8080",
-    "hostIp": "192.168.250.250"
+    "proxyServer": "http://192.168.250.250:8080"
   }
 }
 ```
 
 -   **connectionInfo** (mandatory)
-    -   recentlyBaseAppPath [string] : Recently using project path. Let it be as a default. Wits is mainly run on your current project ex) "."
-    -   baseAppPaths [array] : Paths of your working projects
+    -   deviceIp [string] : Device(TV) Ip address
+    -   hostIp [string] : Host(PC) Ip address
+    -   socketPort [integer] : TV port. It is generated randomly in WITs.
     -   width [string] : Resolution
-    -   ip [string] : TV Ip address
-    -   port [integer] : TV port. It is generated randomly in Wits.
     -   isDebugMode [boolean] : Setting true, chrome inspector is launched automatically. / Setting false, nothing happened.
 -   **profileInfo** (mandatory)
     -   name [string] : Tizen Studio Certificate Profile name
     -   path [string] : Tizen Studio Certificate Profile path
 -   **optionalInfo** (optional)
     -   proxyServer [string] : In case you are behind proxy ex) http://192.168.250.250:8080
-    -   hostIp [string] : Basically wits gets your pc ip address automatically, but use it in case you need to use your custom pc Ip.
 
 *   on `Windows` and `MacOS` both, **Wits** recognises path segment only one separator(**`/`**).
