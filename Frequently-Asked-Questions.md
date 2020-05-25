@@ -215,3 +215,17 @@ $ wits -w
 // Once you run wits -i, wits -s on your project,
 // After then you can use live reload feature as running just "wits -w" respectively.
 ```
+
+***
+
+## Question 10
+If I get a permission denied on Mac, How to resolve it?
+```sh
+connect to....192.168.0.0
+/bin/sh: /Users/toast/Documents/github/Wits/tools/sdb/mac/sdb: Permission denied
+(node:21313) UnhandledPromiseRejectionWarning: Error: Command failed: /Users/toast/Documents/github/Wits/tools/sdb/mac/sdb connect 192.168.0.0:26101
+/bin/sh: /Users/toast/Documents/github/Wits/tools/sdb/mac/sdb: Permission denied
+```
+
+## Answer
+You can give a grant with `chmod` to sdb.
