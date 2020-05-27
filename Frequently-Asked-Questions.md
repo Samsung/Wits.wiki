@@ -219,7 +219,7 @@ $ wits -w
 ***
 
 ## Question 10
-If I get a permission denied on Mac, How to resolve it?
+If I get a permission denied when I run WITs on Mac, How to resolve it?
 ```sh
 connect to....192.168.0.0
 /bin/sh: /Users/toast/Documents/github/Wits/tools/sdb/mac/sdb: Permission denied
@@ -229,3 +229,17 @@ connect to....192.168.0.0
 
 ## Answer
 You can give a grant with `chmod` to sdb.
+
+***
+
+## Question 11
+If I get a permission denied, when you try installing npm globally on Mac, How to resolve it?
+```sh
+Error: EACCES: permission denied
+```
+
+## Answer
+You can install with these options
+```sh
+sudo npm install -g @tizentv/wits --unsafe-perm=true --allow-root
+```
