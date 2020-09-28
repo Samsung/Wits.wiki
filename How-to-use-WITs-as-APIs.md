@@ -1,1 +1,6 @@
- How to use WITs as APIs
+# APIs
+
+## setWitsconfigInfo
+## start
+## watch
+## disconnect
