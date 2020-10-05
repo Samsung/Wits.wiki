@@ -7,11 +7,11 @@
 // async
     void setWitsconfigInfo(WitsInfoData data)
     dictionary WitsInfoData {
-        DOMString width;
+        DOMString? width;
         DOMString deviceIp;
         DOMString hostIp;
         DOMString baseAppPath;
-        boolean IsDebugMode;
+        boolean isDebugMode;
         DOMString profilePath;
     }
 ```
