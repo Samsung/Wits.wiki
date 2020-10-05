@@ -3,6 +3,18 @@
 ## setWitsconfigInfo
 `setWitsconfigInfo` is for setting WITs environment, It should be called before `start` function or `watch` function.
 
+```idl
+    void setWitsconfigInfo(WitsInfoData data)
+    dictionary WitsInfoData {
+        DOMString width;
+        DOMString deviceIp;
+        DOMString hostIp;
+        DOMString baseAppPath;
+        boolean IsDebugMode;
+        DOMString profilePath;
+    }
+```
+
 ## start
 `start` is a sequence for building and installing your application, connecting PC and Target TV, pushing files, supporting live-reload feature.
 
