@@ -3,7 +3,7 @@
 ## setWitsconfigInfo
 `setWitsconfigInfo` is for setting WITs environment, It should be called before `start` function or `watch` function.
 
-```webidl
+```
     void setWitsconfigInfo(WitsInfoData data)
     dictionary WitsInfoData {
         DOMString width;
