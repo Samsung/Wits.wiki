@@ -118,7 +118,7 @@ const id = wits.setOutputChannel(output.appendLine);
 
 ## unsetOutputChannel()
 `unsetOutputChannel()` is for unregistering the output callback. Call the `unsetOutputChannel()` with the return value of the `setOutputChannel()`.
-```widl
+```webidl
     void unsetOutputChannel(long requestId)
 ```
 
