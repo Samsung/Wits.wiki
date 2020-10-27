@@ -96,3 +96,34 @@ await wits.watch();
 const wits = require('@tizentv/wits');
 await wits.disconnect();
 ```
+
+## setOutputChannel()
+`setOutputChannel` is for getting WITs' log information. The return value is integer value between 1000 and 9999, and this value will be used to `unsetOutputChannel`. You can integrate the WITs' log on your application.
+
+```webidl
+    int setOutputChannel(OutputCallback callback)
+    interface OutputCallback {
+        void online();
+    };
+```
+
+``` js
+// integrate to VS Code output
+const wits = require('@tizentv/wits');
+const vscode = require('vscode');
+
+const output = vscode.window.createOutputChannel('WITs output');
+const id = wits.setOutputChannel(output.appendLine);
+```
+
+## unsetOutputChannel()
+`unsetOutputChannel` is for unregistering the output callback. Call the `unsetOutputChannel` with the return value of the `setOutputChannel()`.
+```widl
+    void unsetOutputChannel(long requestId)
+```
+
+```
+const wits = require('@tizentv/wits');
+
+wits.unsetOutputChannel(id);
+```
