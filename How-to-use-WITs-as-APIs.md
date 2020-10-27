@@ -1,7 +1,7 @@
 # APIs
 
-## setWitsconfigInfo
-`setWitsconfigInfo` is for setting WITs environment, It should be called before `start` function or `watch` function.
+## setWitsconfigInfo()
+`setWitsconfigInfo()` is for setting WITs environment, It should be called before `start` function or `watch` function.
 
 ```webidl
 // async
@@ -32,8 +32,8 @@ const data = {
 await wits.setWitsconfigInfo(data);
 ```
 
-## start
-`start` is a sequence for building and installing your application, connecting PC and Target TV, pushing files, supporting live-reload feature.
+## start()
+`start()` is a sequence for building and installing your application, connecting PC and Target TV, pushing files, supporting live-reload feature.
 
 ```webidl
 // async
@@ -57,8 +57,8 @@ await wits.setWitsconfigInfo(data);
 await wits.start();
 ```
 
-## watch
-`watch` is a sequence for connecting PC and Target TV, pushing files, supporting live-reload feature. (Except for re-building and re-installing your application.)
+## watch()
+`watch()` is a sequence for connecting PC and Target TV, pushing files, supporting live-reload feature. (Except for re-building and re-installing your application.)
 
 ```webidl
 // async
@@ -82,8 +82,8 @@ await wits.setWitsconfigInfo(data);
 await wits.watch();
 ```
 
-## disconnect
-`disconnect` is for disconnecting communications between PC and Target TV.
+## disconnect()
+`disconnect()` is for disconnecting communications between PC and Target TV.
 
 ```webidl
 // async
@@ -98,7 +98,7 @@ await wits.disconnect();
 ```
 
 ## setOutputChannel()
-`setOutputChannel` is for getting WITs' log information. The return value is integer value between 1000 and 9999, and this value will be used to `unsetOutputChannel`. You can integrate the WITs' log on your application.
+`setOutputChannel()` is for getting WITs' log information. The return value is integer value between 1000 and 9999, and this value will be used to `unsetOutputChannel()`. You can integrate the WITs' log on your application.
 
 ```webidl
     int setOutputChannel(OutputCallback callback)
@@ -117,12 +117,12 @@ const id = wits.setOutputChannel(output.appendLine);
 ```
 
 ## unsetOutputChannel()
-`unsetOutputChannel` is for unregistering the output callback. Call the `unsetOutputChannel` with the return value of the `setOutputChannel()`.
+`unsetOutputChannel()` is for unregistering the output callback. Call the `unsetOutputChannel()` with the return value of the `setOutputChannel()`.
 ```widl
     void unsetOutputChannel(long requestId)
 ```
 
-```
+```js
 const wits = require('@tizentv/wits');
 
 wits.unsetOutputChannel(id);
