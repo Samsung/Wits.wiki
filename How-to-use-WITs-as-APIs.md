@@ -101,7 +101,7 @@ await wits.disconnect();
 `setOutputChannel()` is for getting WITs' log information. The return value is integer value between 1000 and 9999, and this value will be used to `unsetOutputChannel()`. You can integrate the WITs' log on your application.
 
 ```webidl
-    int setOutputChannel(OutputCallback callback)
+    long setOutputChannel(OutputCallback callback)
     interface OutputCallback {
         void online();
     };
