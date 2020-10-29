@@ -243,30 +243,3 @@ You can install with these options
 ```sh
 sudo npm install -g @tizentv/wits --unsafe-perm=true --allow-root
 ```
-
-***
-
-## Question 12
-When I use "tizen.filesystem" to access my local file which is located in my application.
-But I've got an error message It can't be accessed.
-How can I do?
-
-## Answer
-```js
-loadLocalFile = function (path) {
-    var result = null;
-
-    var xhr = new XMLHttpRequest();
-    if (xhr !== null) {
-        xhr.open('GET', path, false);
-        xhr.send(null);
-        if (xhr.readyState === 4) {
-            result = xhr.responseText;
-        } else {
-            throw 'Failed to load JSON';
-        }
-    }
-};
-
-loadLocalFile('./data/mylist.json');
-```
